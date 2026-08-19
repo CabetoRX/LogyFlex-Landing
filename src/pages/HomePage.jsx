@@ -186,8 +186,8 @@ export default function HomePage() {
       </header>
 
       {/* Hero */}
-      <section id="inicio" className="relative isolate flex min-h-[100dvh] items-end overflow-hidden bg-black">
-        <div className="relative mx-auto w-full max-w-[80rem] px-5 pb-16 pt-32 sm:pb-24">
+      <section id="inicio" className="relative isolate overflow-hidden bg-black">
+        <div className="relative mx-auto w-full max-w-[80rem] px-5 pb-12 pt-10 sm:pb-16 sm:pt-14">
           <motion.p
             initial={{ opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}

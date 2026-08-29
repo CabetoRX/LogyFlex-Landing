@@ -34,6 +34,7 @@ const IMG_LOCAL =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/65879f2936d0a62292a1e0f11582f53b.jpg';
 const IMG_REPUESTOS =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/4e55e60cdbf822e1e1c2f83405df6991.jpg';
+const IMG_EMPAQUES = '/images/empaques-rapidos-logyflex.png';
 
 const services = [
   {
@@ -93,9 +94,9 @@ const services = [
     tag: '04',
     title: 'Empaques rápidos',
     lead: 'Empaques hechos a medida para cada envío, resistentes y personalizados para proteger lo que importa.',
-    image: IMG_TRICICLO,
+    image: IMG_EMPAQUES,
     alt: 'Servicio de empaques rápidos LogyFlex con cajas personalizadas y materiales resistentes',
-    imgClass: 'object-contain bg-black',
+    imgClass: 'object-contain bg-white',
     points: [
       'Cajas hechas a medida para cada necesidad',
       'Materiales resistentes y de alta calidad',

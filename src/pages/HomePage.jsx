@@ -87,6 +87,25 @@ const services = [
     ],
     cta: 'Hola LogyFlex, ando buscando un repuesto para mi moto.',
   },
+  {
+    id: 'empaques',
+    icon: Package,
+    tag: '04',
+    title: 'Empaques rápidos',
+    lead: 'Empaques hechos a medida para cada envío, resistentes y personalizados para proteger lo que importa.',
+    image: IMG_TRICICLO,
+    alt: 'Servicio de empaques rápidos LogyFlex con cajas personalizadas y materiales resistentes',
+    imgClass: 'object-contain bg-black',
+    points: [
+      'Cajas hechas a medida para cada necesidad',
+      'Materiales resistentes y de alta calidad',
+      'Personalización con tu marca',
+      'Diseños pensados para proteger tu producto',
+      'Cajas personalizadas para todo tipo de necesidades',
+      'Calidad que se ve. Seguridad que se siente.',
+    ],
+    cta: 'Hola LogyFlex, quiero cotizar empaques personalizados.',
+  },
 ];
 
 const audience = [
@@ -128,12 +147,12 @@ export default function HomePage() {
         <title>LogyFlex | Paquetería, alquiler de motos y repuestos en Campamento, Olancho</title>
         <meta
           name="description"
-          content="LogyFlex es la empresa de logística local de Campamento, Olancho: envíos y paquetería el mismo día, alquiler de motocicletas y venta de repuestos y accesorios. Pedidos por WhatsApp."
+          content="LogyFlex es la empresa de logística local de Campamento, Olancho: envíos, paquetería, empaques, alquiler de motocicletas y venta de repuestos y accesorios. Pedidos por WhatsApp."
         />
       </Helmet>
       <Seo
         title="LogyFlex | Logística local en Campamento, Olancho"
-        description="Paquetería, alquiler de motocicletas y repuestos en Campamento, Olancho y comunidades cercanas."
+        description="Paquetería, empaques, alquiler de motocicletas y repuestos en Campamento, Olancho y comunidades cercanas."
         image={LOGO_WIDE}
         siteName="LogyFlex"
       />
@@ -301,7 +320,7 @@ export default function HomePage() {
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Servicios</p>
             <h2 className="mt-3 max-w-3xl font-display text-[clamp(2rem,5vw,3.5rem)] font-bold uppercase leading-[1] text-primary">
-              Tres formas de resolver tu logística
+              Cuatro formas de resolver tu logística
             </h2>
           </Reveal>
 
@@ -341,7 +360,7 @@ export default function HomePage() {
                       ))}
                     </ul>
                     <WhatsAppButton message={s.cta} className="mt-8">
-                      Consultar este servicio
+                      {s.id === 'empaques' ? 'Cotizar empaques' : 'Consultar este servicio'}
                     </WhatsAppButton>
                   </div>
                 </article>

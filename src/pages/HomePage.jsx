@@ -35,6 +35,58 @@ const IMG_LOCAL =
 const IMG_REPUESTOS =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/4e55e60cdbf822e1e1c2f83405df6991.jpg';
 const IMG_EMPAQUES = '/images/empaques-rapidos-logyflex.png';
+const IMG_PAQUETERIA_PERSONALIZADA = '/images/paqueteria-personalizada-logyflex.png';
+
+const packagingBenefits = [
+  {
+    icon: Package,
+    title: 'Hechos a tu medida',
+    text: 'Adaptamos el tamaño del empaque al producto.',
+  },
+  {
+    icon: ShieldCheck,
+    title: 'Resistentes',
+    text: 'Materiales pensados para proteger durante el manejo y transporte.',
+  },
+  {
+    icon: Store,
+    title: 'Personalizados',
+    text: 'Agrega identidad de marca a tus empaques.',
+  },
+  {
+    icon: Users,
+    title: 'Presentación profesional',
+    text: 'Mejora la experiencia de entrega de tus clientes.',
+  },
+];
+
+const packagingSolutions = [
+  'Cajas de diferentes tamaños',
+  'Cajas hechas a medida',
+  'Cajas personalizadas',
+  'Empaques para productos',
+  'Empaques para pedidos de comercios',
+  'Empaques para e-commerce',
+  'Empaques para regalos y detalles',
+  'Empaques para documentos o artículos delicados',
+];
+
+const packagingProcess = [
+  'Tu producto',
+  'Elegimos el empaque',
+  'Personalizamos',
+  'Protegemos',
+  'Listo para entregar',
+];
+
+const packagingAudiences = [
+  'Tiendas',
+  'Emprendedores',
+  'E-commerce',
+  'Negocios locales',
+  'Regalos y detalles',
+  'Ventas por redes sociales',
+];
 
 const services = [
   {
@@ -92,20 +144,19 @@ const services = [
     id: 'empaques',
     icon: Package,
     tag: '04',
-    title: 'Empaques rápidos',
-    lead: 'Empaques hechos a medida para cada envío, resistentes y personalizados para proteger lo que importa.',
+    title: 'Empaques personalizados',
+    lead: 'Cajas y soluciones de empaque hechas según tu necesidad.',
     image: IMG_EMPAQUES,
     alt: 'Servicio de empaques rápidos LogyFlex con cajas personalizadas y materiales resistentes',
     imgClass: 'object-contain bg-white',
     points: [
-      'Cajas hechas a medida para cada necesidad',
-      'Materiales resistentes y de alta calidad',
+      'Empaques hechos a medida',
       'Personalización con tu marca',
-      'Diseños pensados para proteger tu producto',
-      'Cajas personalizadas para todo tipo de necesidades',
-      'Calidad que se ve. Seguridad que se siente.',
+      'Materiales resistentes para proteger el producto',
+      'Soluciones para comercios y emprendimientos',
     ],
     cta: 'Hola LogyFlex, quiero cotizar empaques personalizados.',
+    href: '#empaques-personalizados',
   },
 ];
 
@@ -153,7 +204,7 @@ export default function HomePage() {
       </Helmet>
       <Seo
         title="LogyFlex | Logística local en Campamento, Olancho"
-        description="Paquetería, empaques, alquiler de motocicletas y repuestos en Campamento, Olancho y comunidades cercanas."
+        description="LogyFlex ofrece paquetería local, empaques personalizados, cajas personalizadas, alquiler de motocicletas y repuestos en Campamento, Olancho."
         image={LOGO_WIDE}
         siteName="LogyFlex"
       />
@@ -271,6 +322,114 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Featured packaging */}
+      <section id="empaques-personalizados" className="overflow-hidden bg-primary py-16 text-primary-foreground sm:py-24">
+        <div className="mx-auto grid max-w-[80rem] gap-10 px-5 md:grid-cols-[0.9fr_1.1fr] md:items-center">
+          <Reveal>
+            <p className="inline-flex rounded-sm bg-accent px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-white">
+              Nuevo servicio
+            </p>
+            <h2 className="mt-5 max-w-2xl font-display text-[clamp(2.25rem,5.5vw,4.5rem)] font-extrabold uppercase leading-[0.95] text-white">
+              Empaques hechos a medida para tu negocio
+            </h2>
+            <p className="mt-5 max-w-xl text-base leading-relaxed text-white/80 sm:text-lg">
+              Diseñamos y preparamos soluciones de empaque resistentes, personalizadas y adaptadas a cada
+              producto, para que tus entregas tengan una presentación más profesional y una mejor protección.
+            </p>
+            <p className="mt-4 max-w-xl border-l-2 border-[hsl(45_100%_50%)] pl-4 text-sm leading-relaxed text-white/85">
+              Preparamos tu paquete y también podemos ayudarte con su entrega en Campamento y alrededores.
+            </p>
+
+            <div className="mt-8 grid gap-4 sm:grid-cols-2">
+              {packagingBenefits.map((benefit) => (
+                <article key={benefit.title} className="border border-white/15 bg-white/5 p-4">
+                  <benefit.icon className="h-5 w-5 text-[hsl(45_100%_50%)]" strokeWidth={2.1} />
+                  <h3 className="mt-3 font-display text-xl font-bold uppercase text-white">
+                    {benefit.title}
+                  </h3>
+                  <p className="mt-1 text-sm leading-relaxed text-white/70">{benefit.text}</p>
+                </article>
+              ))}
+            </div>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <WhatsAppButton message="Hola LogyFlex, quiero cotizar empaques personalizados.">
+                Cotizar empaques
+              </WhatsAppButton>
+              <a
+                href="#soluciones-empaque"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-white/30 px-6 text-sm font-semibold uppercase tracking-wide text-white transition hover:border-[hsl(45_100%_50%)] hover:text-[hsl(45_100%_50%)] active:scale-[0.98]"
+              >
+                Ver soluciones <ArrowRight className="h-4 w-4" />
+              </a>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <figure className="relative">
+              <div className="absolute -right-3 -top-3 hidden h-full w-full border-2 border-[hsl(45_100%_50%/0.7)] sm:block" />
+              <img
+                src={IMG_PAQUETERIA_PERSONALIZADA}
+                alt="Paquetería personalizada de LogyFlex con cajas, sobres y materiales de empaque"
+                className="relative aspect-[16/10] w-full rounded-sm border border-white/15 object-cover object-center shadow-[0_24px_55px_-28px_hsl(0_0%_0%/0.85)]"
+              />
+            </figure>
+          </Reveal>
+        </div>
+
+        <div id="soluciones-empaque" className="mx-auto mt-12 max-w-[80rem] px-5">
+          <Reveal>
+            <div className="grid gap-8 border-t border-white/15 pt-8 md:grid-cols-[0.8fr_1.2fr]">
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[hsl(45_100%_50%)]">
+                  Soluciones de empaque
+                </p>
+                <p className="mt-3 max-w-sm font-display text-3xl font-bold uppercase leading-tight text-white">
+                  Cajas personalizadas para todo tipo de necesidades.
+                </p>
+              </div>
+              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {packagingSolutions.map((solution) => (
+                  <p key={solution} className="border border-white/15 bg-black/20 p-3 text-sm font-medium text-white/80">
+                    {solution}
+                  </p>
+                ))}
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.1}>
+            <div className="mt-10 grid gap-8 md:grid-cols-[1fr_0.75fr] md:items-start">
+              <ol className="grid gap-3 sm:grid-cols-5">
+                {packagingProcess.map((step, index) => (
+                  <li key={step} className="relative border border-white/15 bg-white/5 p-4">
+                    <span className="font-display text-3xl font-bold text-[hsl(45_100%_50%)]">
+                      {String(index + 1).padStart(2, '0')}
+                    </span>
+                    <p className="mt-5 text-sm font-semibold uppercase leading-tight text-white">{step}</p>
+                  </li>
+                ))}
+              </ol>
+              <div>
+                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[hsl(45_100%_50%)]">
+                  Ideal para
+                </p>
+                <div className="mt-3 flex flex-wrap gap-2">
+                  {packagingAudiences.map((item) => (
+                    <span key={item} className="rounded-sm border border-white/15 px-3 py-2 text-sm text-white/75">
+                      {item}
+                    </span>
+                  ))}
+                </div>
+                <p className="mt-5 font-display text-2xl font-bold uppercase leading-tight text-white">
+                  Calidad que se ve. Seguridad que se siente.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
       {/* Ticker */}
       <div className="overflow-hidden border-y border-[hsl(45_100%_50%)] bg-black py-3">
         <div className="marquee-track flex w-max gap-8 whitespace-nowrap">
@@ -360,9 +519,18 @@ export default function HomePage() {
                         </li>
                       ))}
                     </ul>
-                    <WhatsAppButton message={s.cta} className="mt-8">
-                      {s.id === 'empaques' ? 'Cotizar empaques' : 'Consultar este servicio'}
-                    </WhatsAppButton>
+                    {s.href ? (
+                      <a
+                        href={s.href}
+                        className="mt-8 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-primary/30 px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-primary transition-all duration-200 hover:bg-primary hover:text-primary-foreground active:scale-[0.98]"
+                      >
+                        Conocer más <ArrowRight className="h-4 w-4" />
+                      </a>
+                    ) : (
+                      <WhatsAppButton message={s.cta} className="mt-8">
+                        Consultar este servicio
+                      </WhatsAppButton>
+                    )}
                   </div>
                 </article>
               </Reveal>

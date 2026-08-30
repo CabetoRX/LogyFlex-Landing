@@ -34,7 +34,6 @@ const IMG_LOCAL =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/65879f2936d0a62292a1e0f11582f53b.jpg';
 const IMG_REPUESTOS =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/4e55e60cdbf822e1e1c2f83405df6991.jpg';
-const IMG_EMPAQUES = '/images/empaques-rapidos-logyflex.png';
 const IMG_PAQUETERIA_PERSONALIZADA = '/images/paqueteria-personalizada-logyflex.png';
 
 const packagingBenefits = [
@@ -139,24 +138,6 @@ const services = [
       'Asesoría directa por WhatsApp con fotos del repuesto',
     ],
     cta: 'Hola LogyFlex, ando buscando un repuesto para mi moto.',
-  },
-  {
-    id: 'empaques',
-    icon: Package,
-    tag: '04',
-    title: 'Empaques personalizados',
-    lead: 'Cajas y soluciones de empaque hechas según tu necesidad.',
-    image: IMG_EMPAQUES,
-    alt: 'Servicio de empaques rápidos LogyFlex con cajas personalizadas y materiales resistentes',
-    imgClass: 'object-contain bg-white',
-    points: [
-      'Empaques hechos a medida',
-      'Personalización con tu marca',
-      'Materiales resistentes para proteger el producto',
-      'Soluciones para comercios y emprendimientos',
-    ],
-    cta: 'Hola LogyFlex, quiero cotizar empaques personalizados.',
-    href: '#empaques-personalizados',
   },
 ];
 
@@ -323,7 +304,7 @@ export default function HomePage() {
       </section>
 
       {/* Featured packaging */}
-      <section id="empaques-personalizados" className="overflow-hidden bg-primary py-16 text-primary-foreground sm:py-24">
+      <section id="empaques-personalizados" className="overflow-hidden border-y border-[hsl(45_100%_50%/0.28)] bg-[radial-gradient(circle_at_78%_18%,hsl(45_100%_50%/0.14),transparent_32%),linear-gradient(135deg,hsl(0_0%_5%),hsl(0_0%_10%)_45%,hsl(0_0%_3%))] py-16 text-primary-foreground sm:py-24">
         <div className="mx-auto grid max-w-[80rem] gap-10 px-5 md:grid-cols-[0.9fr_1.1fr] md:items-center">
           <Reveal>
             <p className="inline-flex rounded-sm bg-accent px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.22em] text-white">
@@ -371,7 +352,7 @@ export default function HomePage() {
               <img
                 src={IMG_PAQUETERIA_PERSONALIZADA}
                 alt="Paquetería personalizada de LogyFlex con cajas, sobres y materiales de empaque"
-                className="relative aspect-[16/10] w-full rounded-sm border border-white/15 object-cover object-center shadow-[0_24px_55px_-28px_hsl(0_0%_0%/0.85)]"
+                className="relative aspect-[16/10] w-full rounded-sm border border-[hsl(45_100%_50%/0.35)] object-cover object-center shadow-[0_30px_70px_-26px_hsl(45_100%_50%/0.35)]"
               />
             </figure>
           </Reveal>
@@ -448,7 +429,7 @@ export default function HomePage() {
       <section className="mx-auto max-w-[72rem] px-5 py-20 sm:py-28">
         <div className="grid gap-12 md:grid-cols-[1.1fr_1fr] md:items-end">
           <Reveal>
-            <h2 className="font-display text-[clamp(2rem,4.5vw,3.25rem)] font-bold uppercase leading-[1.02] text-primary">
+            <h2 className="font-display text-[clamp(2rem,4.5vw,3.25rem)] font-bold uppercase leading-[1.02] text-white">
               Un solo aliado para mover producto, gente y repuestos
             </h2>
           </Reveal>
@@ -475,12 +456,12 @@ export default function HomePage() {
       </section>
 
       {/* Services */}
-      <section id="servicios" className="bg-secondary/60 py-20 sm:py-28">
+      <section id="servicios" className="border-y border-white/10 bg-[hsl(0_0%_7%)] py-20 sm:py-28">
         <div className="mx-auto max-w-[80rem] px-5">
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Servicios</p>
-            <h2 className="mt-3 max-w-3xl font-display text-[clamp(2rem,5vw,3.5rem)] font-bold uppercase leading-[1] text-primary">
-              Cuatro formas de resolver tu logística
+            <h2 className="mt-3 max-w-3xl font-display text-[clamp(2rem,5vw,3.5rem)] font-bold uppercase leading-[1] text-white">
+              Tres formas de resolver tu logística
             </h2>
           </Reveal>
 
@@ -489,7 +470,7 @@ export default function HomePage() {
               <Reveal key={s.id} y={30}>
                 <article
                   id={s.id}
-                  className={`grid items-center gap-8 md:grid-cols-2 md:gap-14 ${
+                  className={`grid items-center gap-8 border border-white/10 bg-[hsl(0_0%_9%)] p-5 shadow-[0_24px_60px_-38px_hsl(0_0%_0%)] md:grid-cols-2 md:gap-14 md:p-8 ${
                     i % 2 === 1 ? 'md:[&>figure]:order-2' : ''
                   }`}
                 >
@@ -498,23 +479,23 @@ export default function HomePage() {
                     <img
                       src={s.image}
                       alt={s.alt}
-                      className={`relative aspect-[4/3] w-full rounded-sm shadow-[0_24px_50px_-28px_hsl(0_0%_0%/0.55)] ${s.imgClass || 'object-cover'}`}
+                      className={`relative aspect-[4/3] w-full rounded-sm border border-white/10 shadow-[0_24px_50px_-28px_hsl(0_0%_0%/0.85)] ${s.imgClass || 'object-cover'}`}
                     />
                   </figure>
                   <div>
                     <div className="flex items-center gap-3">
-                      <span className="flex h-11 w-11 items-center justify-center rounded-sm bg-primary text-primary-foreground">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-sm bg-[hsl(45_100%_50%)] text-black">
                         <s.icon className="h-5 w-5" strokeWidth={2.1} />
                       </span>
-                      <span className="font-display text-4xl font-bold text-border">{s.tag}</span>
+                      <span className="font-display text-4xl font-bold text-white/20">{s.tag}</span>
                     </div>
-                    <h3 className="mt-5 font-display text-3xl font-bold uppercase leading-tight text-primary sm:text-4xl">
+                    <h3 className="mt-5 font-display text-3xl font-bold uppercase leading-tight text-white sm:text-4xl">
                       {s.title}
                     </h3>
                     <p className="mt-3 max-w-lg text-base leading-relaxed text-muted-foreground">{s.lead}</p>
                     <ul className="mt-6 space-y-3 border-l-2 border-accent/60 pl-5">
                       {s.points.map((p) => (
-                        <li key={p} className="text-sm leading-relaxed text-foreground/85">
+                        <li key={p} className="text-sm leading-relaxed text-white/85">
                           {p}
                         </li>
                       ))}
@@ -522,7 +503,7 @@ export default function HomePage() {
                     {s.href ? (
                       <a
                         href={s.href}
-                        className="mt-8 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-primary/30 px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-primary transition-all duration-200 hover:bg-primary hover:text-primary-foreground active:scale-[0.98]"
+                        className="mt-8 inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-[hsl(45_100%_50%/0.45)] px-6 py-3.5 text-sm font-semibold uppercase tracking-wide text-[hsl(45_100%_50%)] transition-all duration-200 hover:bg-[hsl(45_100%_50%)] hover:text-black active:scale-[0.98]"
                       >
                         Conocer más <ArrowRight className="h-4 w-4" />
                       </a>
@@ -543,16 +524,16 @@ export default function HomePage() {
       <section id="clientes" className="mx-auto max-w-[80rem] px-5 py-20 sm:py-28">
         <Reveal>
           <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Para quién trabajamos</p>
-          <h2 className="mt-3 max-w-2xl font-display text-[clamp(1.9rem,4.5vw,3rem)] font-bold uppercase leading-[1.02] text-primary">
+          <h2 className="mt-3 max-w-2xl font-display text-[clamp(1.9rem,4.5vw,3rem)] font-bold uppercase leading-[1.02] text-white">
             Si algo se mueve en Campamento, probablemente lo movemos nosotros
           </h2>
         </Reveal>
-        <div className="mt-12 grid gap-px overflow-hidden rounded-sm bg-border sm:grid-cols-2">
+        <div className="mt-12 grid gap-px overflow-hidden rounded-sm bg-white/10 sm:grid-cols-2">
           {audience.map((a, i) => (
             <Reveal key={a.title} delay={i * 0.05}>
-              <div className="h-full bg-background p-7">
+              <div className="h-full bg-card p-7">
                 <a.icon className="h-6 w-6 text-accent" strokeWidth={2} />
-                <h3 className="mt-4 font-display text-2xl font-bold uppercase text-primary">{a.title}</h3>
+                <h3 className="mt-4 font-display text-2xl font-bold uppercase text-white">{a.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{a.text}</p>
               </div>
             </Reveal>
@@ -611,7 +592,7 @@ export default function HomePage() {
         <div className="grid gap-12 md:grid-cols-[1.05fr_1fr]">
           <Reveal>
             <p className="text-xs font-semibold uppercase tracking-[0.22em] text-accent">Contacto</p>
-            <h2 className="mt-3 font-display text-[clamp(2rem,5vw,3.25rem)] font-bold uppercase leading-[1] text-primary">
+            <h2 className="mt-3 font-display text-[clamp(2rem,5vw,3.25rem)] font-bold uppercase leading-[1] text-white">
               Escribinos y coordinamos hoy mismo
             </h2>
             <p className="mt-5 max-w-lg text-base leading-relaxed text-muted-foreground">
@@ -624,57 +605,57 @@ export default function HomePage() {
               </WhatsAppButton>
               <a
                 href={TEL}
-                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-primary/25 px-6 text-sm font-semibold uppercase tracking-wide text-primary transition hover:bg-primary hover:text-primary-foreground active:scale-[0.98]"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-sm border border-[hsl(45_100%_50%/0.45)] px-6 text-sm font-semibold uppercase tracking-wide text-[hsl(45_100%_50%)] transition hover:bg-[hsl(45_100%_50%)] hover:text-black active:scale-[0.98]"
               >
                 <Phone className="h-4 w-4" /> Llamar {PHONE_DISPLAY}
               </a>
             </div>
           </Reveal>
           <Reveal delay={0.1}>
-            <div className="divide-y divide-border border border-border bg-card">
+            <div className="divide-y divide-white/10 border border-white/10 bg-card">
               <a
                 href={wa('Hola LogyFlex, quiero hacer un pedido.')}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-start gap-4 p-5 transition hover:bg-secondary/80"
+                className="flex items-start gap-4 p-5 transition hover:bg-white/5"
               >
                 <MessageCircle className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">WhatsApp</p>
-                  <p className="mt-0.5 font-medium text-foreground">{PHONE_DISPLAY}</p>
+                  <p className="mt-0.5 font-medium text-white">{PHONE_DISPLAY}</p>
                   <p className="mt-1 text-xs text-accent">Toca para chatear</p>
                 </div>
               </a>
-              <a href={TEL} className="flex items-start gap-4 p-5 transition hover:bg-secondary/80">
+              <a href={TEL} className="flex items-start gap-4 p-5 transition hover:bg-white/5">
                 <Phone className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Teléfono</p>
-                  <p className="mt-0.5 font-medium text-foreground">{PHONE_DISPLAY}</p>
+                  <p className="mt-0.5 font-medium text-white">{PHONE_DISPLAY}</p>
                   <p className="mt-1 text-xs text-accent">Toca para llamar</p>
                 </div>
               </a>
               <a
                 href="mailto:logyflexcompany@gmail.com"
-                className="flex items-start gap-4 p-5 transition hover:bg-secondary/80"
+                className="flex items-start gap-4 p-5 transition hover:bg-white/5"
               >
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Correo</p>
-                  <p className="mt-0.5 font-medium text-foreground">logyflexcompany@gmail.com</p>
+                  <p className="mt-0.5 font-medium text-white">logyflexcompany@gmail.com</p>
                 </div>
               </a>
               <div className="flex items-start gap-4 p-5">
                 <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Ubicación</p>
-                  <p className="mt-0.5 font-medium text-foreground">Campamento, Olancho, Honduras</p>
+                  <p className="mt-0.5 font-medium text-white">Campamento, Olancho, Honduras</p>
                 </div>
               </div>
               <div className="flex items-start gap-4 p-5">
                 <Clock className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Horario</p>
-                  <p className="mt-0.5 font-medium text-foreground">
+                  <p className="mt-0.5 font-medium text-white">
                     Lun a Sáb · 9:00 a. m. – 6:00 p. m. · Dom · 9:00 a. m. – 2:00 p. m.
                   </p>
                 </div>

@@ -1,6 +1,5 @@
 import React from 'react';
 
-import { motion } from 'framer-motion';
 import {
   Package,
   Bike,
@@ -175,6 +174,7 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <Seo />
+      <a href="#contenido" className="skip-link">Saltar al contenido</a>
 
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-border bg-black text-white">
@@ -194,21 +194,22 @@ export default function HomePage() {
               </span>
             </span>
           </a>
-          <nav className="ml-auto hidden items-center gap-7 text-sm font-medium text-white/75 md:flex">
+          <nav aria-label="Navegación principal" className="ml-auto hidden items-center gap-5 text-sm font-medium text-white/75 lg:flex">
+            <a className="transition hover:text-[hsl(45_100%_50%)]" href="#empaques-personalizados">Empaques</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#servicios">Servicios</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#cobertura">Cobertura</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#clientes">Para quién</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#contacto">Contacto</a>
           </nav>
-          <div className="ml-auto flex items-center gap-2 md:ml-0">
+          <div className="ml-auto flex items-center gap-2 lg:ml-0">
             <a
               href={TEL}
               className="inline-flex min-h-[44px] items-center gap-2 rounded-sm border border-white/25 px-3 text-sm font-semibold text-white transition hover:border-[hsl(45_100%_50%)] hover:text-[hsl(45_100%_50%)] active:scale-[0.98]"
               aria-label={`Llamar a LogyFlex al ${PHONE_DISPLAY}`}
             >
               <Phone className="h-4 w-4" strokeWidth={2.2} />
-              <span className="hidden lg:inline">{PHONE_DISPLAY}</span>
-              <span className="lg:hidden">Llamar</span>
+              <span className="hidden xl:inline">{PHONE_DISPLAY}</span>
+              <span className="xl:hidden">Llamar</span>
             </a>
             <a
               href={wa('Hola LogyFlex, necesito información sobre sus servicios.')}
@@ -221,23 +222,24 @@ export default function HomePage() {
             </a>
           </div>
         </div>
+        <nav aria-label="Navegación móvil" className="flex gap-5 overflow-x-auto border-t border-white/10 px-5 text-sm font-medium text-white/85 lg:hidden">
+          <a className="flex min-h-[44px] shrink-0 items-center" href="#empaques-personalizados">Empaques</a>
+          <a className="flex min-h-[44px] shrink-0 items-center" href="#servicios">Servicios</a>
+          <a className="flex min-h-[44px] shrink-0 items-center" href="#cobertura">Cobertura</a>
+          <a className="flex min-h-[44px] shrink-0 items-center" href="#contacto">Contacto</a>
+        </nav>
       </header>
 
+      <main id="contenido" tabIndex={-1}>
       {/* Hero */}
       <section id="inicio" className="relative isolate overflow-hidden bg-black">
         <div className="relative mx-auto w-full max-w-[80rem] px-5 pb-12 pt-10 sm:pb-16 sm:pt-14">
-          <motion.p
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
+          <p
             className="mb-5 inline-flex items-center gap-2 rounded-sm border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-white/90"
           >
             <MapPin className="h-3.5 w-3.5" /> Campamento, Olancho · Honduras
-          </motion.p>
-          <motion.h1
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.08 }}
+          </p>
+          <h1
             className="max-w-4xl font-display text-[clamp(2.75rem,9vw,6.5rem)] font-extrabold uppercase leading-[0.92] text-white"
           >
             Logística en Campamento que{' '}
@@ -245,20 +247,14 @@ export default function HomePage() {
               mueve tu día
               <span className="absolute -bottom-1 left-0 h-[0.14em] w-full rounded-full bg-[hsl(45_100%_50%)]" />
             </span>
-          </motion.h1>
-          <motion.p
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.16 }}
+          </h1>
+          <p
             className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg"
           >
             LogyFlex conecta personas, comercio y movilidad a través de servicios prácticos de logística
             local: paquetería, alquiler de motocicletas y venta de repuestos y accesorios.
-          </motion.p>
-          <motion.div
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.24 }}
+          </p>
+          <div
             className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
           >
             <WhatsAppButton message="Hola LogyFlex, quiero solicitar un servicio.">
@@ -276,16 +272,13 @@ export default function HomePage() {
             >
               Ver servicios <ArrowRight className="h-4 w-4" />
             </a>
-          </motion.div>
-          <motion.div
-            initial={false}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.32 }}
+          </div>
+          <div
             className="mt-7 inline-flex max-w-2xl items-center gap-3 border-l-2 border-[hsl(45_100%_50%)] bg-black/35 px-4 py-3 text-sm text-white/90 backdrop-blur-sm"
           >
             <Clock className="h-5 w-5 shrink-0 text-[hsl(45_100%_50%)]" strokeWidth={2} />
             <span><strong className="font-semibold text-white">Horario de atención:</strong> lunes a sábado, 9:00 a. m. – 6:00 p. m. · domingo, 9:00 a. m. – 2:00 p. m.</span>
-          </motion.div>
+          </div>
         </div>
       </section>
 
@@ -337,6 +330,8 @@ export default function HomePage() {
               <div className="absolute -right-3 -top-3 hidden h-full w-full border-2 border-[hsl(45_100%_50%/0.7)] sm:block" />
               <img
                 src={IMG_PAQUETERIA_PERSONALIZADA}
+                loading="lazy"
+                decoding="async"
                 alt="Paquetería personalizada de LogyFlex con cajas, sobres y materiales de empaque"
                 className="relative aspect-[16/10] w-full rounded-sm border border-[hsl(45_100%_50%/0.35)] object-cover object-center shadow-[0_30px_70px_-26px_hsl(45_100%_50%/0.35)]"
               />
@@ -398,9 +393,9 @@ export default function HomePage() {
       </section>
 
       {/* Ticker */}
-      <div className="overflow-hidden border-y border-[hsl(45_100%_50%)] bg-black py-3">
-        <div className="marquee-track flex w-max gap-8 whitespace-nowrap">
-          {[...ticker, ...ticker, ...ticker, ...ticker].map((t, i) => (
+      <div aria-hidden="true" className="overflow-hidden border-y border-[hsl(45_100%_50%)] bg-black py-3">
+        <div className="mx-auto flex max-w-[80rem] flex-wrap justify-center gap-x-6 gap-y-2 px-5">
+          {ticker.map((t, i) => (
             <span
               key={i}
               className="font-display text-lg font-bold uppercase tracking-wide text-white/85"
@@ -627,7 +622,7 @@ export default function HomePage() {
                 <Mail className="mt-0.5 h-5 w-5 shrink-0 text-accent" strokeWidth={2} />
                 <div>
                   <p className="text-xs font-semibold uppercase tracking-wider text-muted-foreground">Correo</p>
-                  <p className="mt-0.5 font-medium text-white">logyflexcompany@gmail.com</p>
+                  <p className="mt-0.5 break-all font-medium text-white">logyflexcompany@gmail.com</p>
                 </div>
               </a>
               <div className="flex items-start gap-4 p-5">
@@ -651,9 +646,10 @@ export default function HomePage() {
         </div>
       </section>
 
+      </main>
       {/* Footer */}
       <footer className="border-t border-[hsl(45_100%_50%/0.35)] bg-black text-white">
-        <div className="mx-auto flex max-w-[80rem] flex-col gap-8 px-5 py-12 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mx-auto flex max-w-[80rem] flex-col gap-8 px-5 py-12 xl:flex-row xl:items-center xl:justify-between">
           <div className="flex items-center gap-4">
             <img
               src={LOGO}
@@ -670,7 +666,8 @@ export default function HomePage() {
               </p>
             </div>
           </div>
-          <nav className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/70">
+          <nav aria-label="Navegación del pie" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/70">
+            <a className="hover:text-[hsl(45_100%_50%)]" href="#empaques-personalizados">Empaques</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#paqueteria">Paquetería</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#motos">Alquiler de motos</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#repuestos">Repuestos</a>
@@ -683,7 +680,7 @@ export default function HomePage() {
       </footer>
 
       {/* Floating contact actions */}
-      <div className="fixed bottom-5 right-5 z-50 flex flex-col gap-3">
+      <div className="fixed bottom-5 right-5 z-50 hidden flex-col gap-3 lg:flex">
         <a
           href={TEL}
           aria-label={`Llamar a LogyFlex al ${PHONE_DISPLAY}`}

@@ -7,6 +7,31 @@ body {
   overflow-x: clip;
 }
 
+/* Leave room for the sticky header when opening section links. */
+[id] {
+  scroll-margin-top: 8rem;
+}
+
+:focus-visible {
+  outline: 3px solid hsl(45 100% 50%);
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 100;
+  padding: 0.75rem 1rem;
+  color: #000;
+  background: hsl(45 100% 50%);
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 @layer base {
   :root {
     /* Official LogyFlex: red, yellow, white, black */
@@ -41,15 +66,5 @@ body {
   .font-display {
     font-family: "Barlow Condensed", "Inter", sans-serif;
     letter-spacing: 0.005em;
-  }
-  .marquee-track {
-    animation: marquee 28s linear infinite;
-  }
-  @keyframes marquee {
-    from { transform: translateX(0); }
-    to { transform: translateX(-50%); }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .marquee-track { animation: none; }
   }
 }

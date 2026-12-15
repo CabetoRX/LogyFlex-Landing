@@ -8,7 +8,6 @@ Landing oficial de LogyFlex migrada desde Hostinger Horizons a un proyecto React
 - Vite 7
 - Tailwind CSS 3
 - React Router
-- Framer Motion
 - Lucide React
 - React Helmet
 
@@ -26,7 +25,7 @@ npm run build
 npm run preview
 ```
 
-El build final se genera en `dist/`.
+El build final se genera en `dist/`. Después de compilar, `scripts/prerender.mjs` genera el HTML completo de la portada con sus metadatos y datos estructurados. React hidrata este contenido en el navegador.
 
 ## Hostinger
 
@@ -40,6 +39,4 @@ Configurar:
 
 Se eliminaron del proyecto de producción los plugins internos de Hostinger Horizons relacionados con editor visual, sesión, iframe, PocketBase de preview y páginas del editor.
 
-### Pendiente recomendado
-
-Las imágenes de la landing siguen referenciadas desde `horizons-cdn.hostinger.com`. Antes de retirar definitivamente el proyecto de Horizons, conviene descargarlas a `public/images/` y cambiar las constantes de `src/pages/HomePage.jsx` por rutas locales.
+Las imágenes se alojan en `public/images/`; la landing no depende del CDN de Horizons. El sitemap público está en `public/sitemap.xml`, referenciado desde `public/robots.txt`.

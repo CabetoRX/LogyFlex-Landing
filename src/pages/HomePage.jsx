@@ -27,13 +27,13 @@ const LOGO =
 const LOGO_WIDE =
   LOGO;
 const IMG_MOTO =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/ecbfdaa6fa53f41adb0b2bc425169a36.jpg';
+  '/images/moto-mg-7s.avif';
 const IMG_TRICICLO =
   '/images/motocarga-zmax-200.avif';
 const IMG_LOCAL =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/65879f2936d0a62292a1e0f11582f53b.jpg';
+  '/images/fachada-logyflex.jpg';
 const IMG_REPUESTOS =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/4e55e60cdbf822e1e1c2f83405df6991.jpg';
+  '/images/interior-tienda-logyflex.jpg';
 const IMG_PAQUETERIA_PERSONALIZADA = '/images/paqueteria-personalizada-logyflex.png';
 
 const packagingBenefits = [
@@ -112,7 +112,7 @@ const services = [
     title: 'Alquiler de motocicletas',
     lead: 'Motos revisadas y listas para trabajar, por día, por semana o por mes, con casco incluido.',
     image: IMG_MOTO,
-    alt: 'Motocicleta roja y negra Zimoto MG150-X Street disponible para alquiler en LogyFlex',
+    alt: 'Motocicleta MG 7S disponible para alquiler en LogyFlex',
     imgClass: 'object-contain bg-black',
     points: [
       'Planes por día, semana o mes con tarifa clara',

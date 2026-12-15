@@ -1,5 +1,5 @@
 import React from 'react';
-import { Helmet } from 'react-helmet';
+
 import { motion } from 'framer-motion';
 import {
   Package,
@@ -24,8 +24,6 @@ const wa = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 const TEL = `tel:+${WHATSAPP}`;
 const LOGO =
   '/images/logo-logyflex.avif';
-const LOGO_WIDE =
-  LOGO;
 const IMG_MOTO =
   '/images/moto-mg-7s.avif';
 const IMG_TRICICLO =
@@ -176,19 +174,7 @@ function WhatsAppButton({ message, children, variant = 'solid', className = '' }
 export default function HomePage() {
   return (
     <div className="min-h-screen bg-background text-foreground">
-      <Helmet>
-        <title>LogyFlex | Paquetería, alquiler de motos y repuestos en Campamento, Olancho</title>
-        <meta
-          name="description"
-          content="LogyFlex es la empresa de logística local de Campamento, Olancho: envíos, paquetería, empaques, alquiler de motocicletas y venta de repuestos y accesorios. Pedidos por WhatsApp."
-        />
-      </Helmet>
-      <Seo
-        title="LogyFlex | Logística local en Campamento, Olancho"
-        description="LogyFlex ofrece paquetería local, empaques personalizados, cajas personalizadas, alquiler de motocicletas y repuestos en Campamento, Olancho."
-        image={LOGO_WIDE}
-        siteName="LogyFlex"
-      />
+      <Seo />
 
       {/* Header */}
       <header className="sticky top-0 z-40 border-b border-border bg-black text-white">
@@ -241,7 +227,7 @@ export default function HomePage() {
       <section id="inicio" className="relative isolate overflow-hidden bg-black">
         <div className="relative mx-auto w-full max-w-[80rem] px-5 pb-12 pt-10 sm:pb-16 sm:pt-14">
           <motion.p
-            initial={{ opacity: 0, y: 14 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
             className="mb-5 inline-flex items-center gap-2 rounded-sm border border-white/25 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-white/90"
@@ -249,19 +235,19 @@ export default function HomePage() {
             <MapPin className="h-3.5 w-3.5" /> Campamento, Olancho · Honduras
           </motion.p>
           <motion.h1
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.08 }}
             className="max-w-4xl font-display text-[clamp(2.75rem,9vw,6.5rem)] font-extrabold uppercase leading-[0.92] text-white"
           >
-            Logística local que{' '}
+            Logística en Campamento que{' '}
             <span className="relative inline-block">
               mueve tu día
               <span className="absolute -bottom-1 left-0 h-[0.14em] w-full rounded-full bg-[hsl(45_100%_50%)]" />
             </span>
           </motion.h1>
           <motion.p
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.16 }}
             className="mt-6 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg"
@@ -270,7 +256,7 @@ export default function HomePage() {
             local: paquetería, alquiler de motocicletas y venta de repuestos y accesorios.
           </motion.p>
           <motion.div
-            initial={{ opacity: 0, y: 20 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.24 }}
             className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap"
@@ -292,7 +278,7 @@ export default function HomePage() {
             </a>
           </motion.div>
           <motion.div
-            initial={{ opacity: 0, y: 16 }}
+            initial={false}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.32 }}
             className="mt-7 inline-flex max-w-2xl items-center gap-3 border-l-2 border-[hsl(45_100%_50%)] bg-black/35 px-4 py-3 text-sm text-white/90 backdrop-blur-sm"
@@ -477,7 +463,7 @@ export default function HomePage() {
                   <figure className="relative">
                     <div className="absolute -left-3 -top-3 hidden h-full w-full border-2 border-accent/40 sm:block" />
                     <img
-                      src={s.image}
+                      src={s.image} loading="lazy" decoding="async"
                       alt={s.alt}
                       className={`relative aspect-[4/3] w-full rounded-sm border border-white/10 shadow-[0_24px_50px_-28px_hsl(0_0%_0%/0.85)] ${s.imgClass || 'object-cover'}`}
                     />
@@ -561,7 +547,7 @@ export default function HomePage() {
             <div className="space-y-6">
               <figure className="overflow-hidden rounded-sm border border-white/15">
                 <img
-                  src={IMG_LOCAL}
+                  src={IMG_LOCAL} loading="lazy" decoding="async"
                   alt="Local LogyFlex en Campamento, Olancho — fachada roja con servicios de repuestos, alquiler y envíos"
                   className="aspect-[16/10] w-full object-cover object-center"
                 />

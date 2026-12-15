@@ -23,13 +23,13 @@ const PHONE_DISPLAY = '+504 9544-1283';
 const wa = (msg) => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
 const TEL = `tel:+${WHATSAPP}`;
 const LOGO =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/6e1fa4b9911c01e186435aee35aa63d2.jpg';
+  '/images/logo-logyflex.avif';
 const LOGO_WIDE =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/61d0d15525547d4b4fc6d347514a4b30.jpg';
+  LOGO;
 const IMG_MOTO =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/ecbfdaa6fa53f41adb0b2bc425169a36.jpg';
 const IMG_TRICICLO =
-  'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/8cc8b0986ca3e67b12d885fe502dfc06.jpg';
+  '/images/motocarga-zmax-200.avif';
 const IMG_LOCAL =
   'https://horizons-cdn.hostinger.com/f2dc7c7b-e70b-4991-9058-8fa98cad439f/65879f2936d0a62292a1e0f11582f53b.jpg';
 const IMG_REPUESTOS =
@@ -95,7 +95,7 @@ const services = [
     title: 'Paquetería y envíos',
     lead: 'Recolectamos, movemos y entregamos el mismo día dentro de Campamento y comunidades cercanas.',
     image: IMG_TRICICLO,
-    alt: 'Triciclo de carga rojo Zimoto Z-REX 200 de LogyFlex para envíos de paquetes',
+    alt: 'Motocarga Zmax 200 para el servicio de paquetería y envíos de LogyFlex',
     imgClass: 'object-contain bg-black',
     points: [
       'Entregas locales el mismo día en el casco urbano',
@@ -197,7 +197,7 @@ export default function HomePage() {
             <img
               src={LOGO}
               alt="LogyFlex S. de R.L. — logo águila"
-              className="h-12 w-12 rounded-sm object-cover object-center ring-1 ring-[hsl(45_100%_50%/0.55)] sm:h-14 sm:w-14"
+              className="h-12 w-12 rounded-sm object-contain object-center sm:h-14 sm:w-14"
             />
             <span className="hidden flex-col leading-none sm:flex">
               <span className="font-display text-xl font-extrabold uppercase tracking-wide text-white">
@@ -672,7 +672,7 @@ export default function HomePage() {
             <img
               src={LOGO}
               alt="LogyFlex S. de R.L."
-              className="h-16 w-16 rounded-sm object-cover ring-1 ring-[hsl(45_100%_50%/0.5)]"
+              className="h-16 w-16 rounded-sm object-contain"
             />
             <div>
               <p className="font-display text-2xl font-extrabold uppercase text-white">

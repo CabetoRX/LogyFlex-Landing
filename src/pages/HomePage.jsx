@@ -194,14 +194,15 @@ export default function HomePage() {
               </span>
             </span>
           </a>
-          <nav aria-label="Navegación principal" className="ml-auto hidden items-center gap-5 text-sm font-medium text-white/75 lg:flex">
+          <nav aria-label="Navegación principal" className="ml-auto hidden items-center gap-5 text-sm font-medium text-white/75 xl:flex">
+            <a className="transition hover:text-[hsl(45_100%_50%)]" href="/manuales/">Manuales y guías</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#empaques-personalizados">Empaques</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#servicios">Servicios</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#cobertura">Cobertura</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#clientes">Para quién</a>
             <a className="transition hover:text-[hsl(45_100%_50%)]" href="#contacto">Contacto</a>
           </nav>
-          <div className="ml-auto flex items-center gap-2 lg:ml-0">
+          <div className="ml-auto flex items-center gap-2 xl:ml-0">
             <a
               href={TEL}
               className="inline-flex min-h-[44px] items-center gap-2 rounded-sm border border-white/25 px-3 text-sm font-semibold text-white transition hover:border-[hsl(45_100%_50%)] hover:text-[hsl(45_100%_50%)] active:scale-[0.98]"
@@ -222,7 +223,8 @@ export default function HomePage() {
             </a>
           </div>
         </div>
-        <nav aria-label="Navegación móvil" className="flex gap-5 overflow-x-auto border-t border-white/10 px-5 text-sm font-medium text-white/85 lg:hidden">
+        <nav aria-label="Navegación móvil" className="flex gap-5 overflow-x-auto border-t border-white/10 px-5 text-sm font-medium text-white/85 xl:hidden">
+          <a className="flex min-h-[44px] shrink-0 items-center" href="/manuales/">Manuales y guías</a>
           <a className="flex min-h-[44px] shrink-0 items-center" href="#empaques-personalizados">Empaques</a>
           <a className="flex min-h-[44px] shrink-0 items-center" href="#servicios">Servicios</a>
           <a className="flex min-h-[44px] shrink-0 items-center" href="#cobertura">Cobertura</a>
@@ -667,6 +669,7 @@ export default function HomePage() {
             </div>
           </div>
           <nav aria-label="Navegación del pie" className="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/70">
+            <a className="hover:text-[hsl(45_100%_50%)]" href="/manuales/">Manuales y guías</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#empaques-personalizados">Empaques</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#paqueteria">Paquetería</a>
             <a className="hover:text-[hsl(45_100%_50%)]" href="#motos">Alquiler de motos</a>
